@@ -1,0 +1,17 @@
+# Runtime output
+launcher.log
+launcher.log.*
+
+# Never commit binaries or local config
+*.exe
+*.exe.old.*
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
