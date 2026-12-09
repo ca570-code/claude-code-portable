@@ -1,0 +1,18 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run test suite (pwsh + Windows PowerShell 5.1)
+        shell: pwsh
+        run: pwsh -NoProfile -File tests/run-tests.ps1
